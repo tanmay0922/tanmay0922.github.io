@@ -279,6 +279,13 @@
       transition: gap 0.2s;
     }
     .project-link:hover { gap: 0.7rem; }
+    .project-links { display: flex; flex-wrap: wrap; gap: 0.4rem 1.4rem; }
+    .project-badge {
+      display: inline-block; vertical-align: middle; margin-left: 0.4rem;
+      background: rgba(99,102,241,0.12); border: 1px solid rgba(99,102,241,0.35);
+      color: var(--primary-light); padding: 0.1rem 0.5rem; border-radius: 5px;
+      font-size: 0.68rem; font-weight: 600; font-family: var(--mono);
+    }
 
     /* ── Achievements ── */
     #achievements { background: var(--surface); }
@@ -730,6 +737,24 @@
     <div class="section-line"></div>
   </div>
   <div class="projects-grid">
+
+    <div class="project-card reveal">
+      <div class="project-icon">🧭</div>
+      <div class="project-title">flowtrace <span class="project-badge">VS Code Marketplace</span></div>
+      <div class="project-desc">VS Code extension that traces every screen to the database: component → API call → endpoint → service → table, as clickable diagrams. Parses both sides with tree-sitter and flags drift, like a call with no backend route. On my own repos it caught an unprotected route and an API that was never wired up. Spring Boot, Express and Django; also a CLI, CI check and MCP server.</div>
+      <div class="project-stack">
+        <span class="stack-tag">TypeScript</span>
+        <span class="stack-tag">tree-sitter</span>
+        <span class="stack-tag">VS Code API</span>
+        <span class="stack-tag">MCP</span>
+        <span class="stack-tag">Mermaid</span>
+        <span class="stack-tag">GitHub Actions</span>
+      </div>
+      <div class="project-links">
+        <a href="https://marketplace.visualstudio.com/items?itemName=tanmay0922.flowtrace-vscode" target="_blank" class="project-link">Install extension <i class="fas fa-arrow-right"></i></a>
+        <a href="https://github.com/tanmay0922/flowtrace" target="_blank" class="project-link">View on GitHub <i class="fas fa-arrow-right"></i></a>
+      </div>
+    </div>
 
     <div class="project-card reveal">
       <div class="project-icon">⚙️</div>
